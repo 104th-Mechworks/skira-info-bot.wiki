@@ -2,7 +2,7 @@
 
 TERMS OF SERVICE AGREEMENT
 
-This Terms of Service Agreement (the "Agreement") is entered into between [Geek-x] ("Bot Owner") and the user ("User") of the [Skira Information Bot] Discord bot (the "Bot").
+This Terms of Service Agreement (the "Agreement") is entered into between [104th-Mechworks] ("Bot Owner") and the user ("User") of the [Skira Information Bot] (the "Bot").
 
 By using the Bot, the User agrees to be bound by the terms of this Agreement. If the User does not agree to the terms of this Agreement, they should immediately discontinue use of the Bot.
 
